@@ -1,0 +1,13 @@
+﻿.idea/
+.venv/
+__pycache__/
+*.py[cod]
+
+code/__pycache__/
+
+output/
+build/
+dist/
+
+code/Results/*
+!code/Results/.gitkeep
